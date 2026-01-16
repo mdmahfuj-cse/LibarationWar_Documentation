@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documents Archive - Liberation War 1971</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap'); h1, h2, h3, h4 { font-family: 'Merriweather', serif; } body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-stone-50 flex flex-col min-h-screen">
+
+    <nav class="navbar bg-emerald-900 text-white shadow-lg sticky top-0 z-50 px-5">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden"><i class="fas fa-bars"></i></div>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-stone-100 rounded-box w-52 text-emerald-900">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="documents.html" class="font-bold bg-emerald-100">Documents</a></li>
+                    <li><a href="interviews.html">Interviews</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-widest"><span class="w-8 h-8 bg-red-600 rounded-full flex items-center justify-center text-xs">1971</span> Liberation Archive</a>
+        </div>
+        <div class="navbar-end hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 gap-4 font-medium">
+                <li><a href="index.html" class="hover:text-red-200 transition">Home</a></li>
+                <li><a href="documents.html" class="border-b-2 border-red-500 text-red-100">Documents</a></li>
+                <li><a href="interviews.html" class="hover:text-red-200 transition">Interviews</a></li>
+                <li><a href="gallery.html" class="hover:text-red-200 transition">Gallery</a></li>
+                <li><a href="contact.html" class="btn btn-sm bg-red-700 hover:bg-red-800 text-white border-none rounded px-6">Contribute</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="relative">
+        <div class="carousel w-full h-[70vh]">
+            
+            <div id="slide1" class="carousel-item relative w-full">
+                <img src="https://images.unsplash.com/photo-1634152962476-4b8a00e1915c?q=80&w=1600&auto=format&fit=crop" class="w-full h-full object-cover" />
+                
+                <div class="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-emerald-900/70 to-transparent flex items-center">
+                    <div class="px-8 md:px-20 max-w-2xl text-white">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider">Historical Landmark</span>
+                            <span class="text-emerald-200 text-sm border-l border-emerald-500 pl-3">April 10, 1971</span>
+                        </div>
+                        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">Proclamation of Independence</h1>
+                        <p class="text-lg text-emerald-100 mb-8 border-l-4 border-red-600 pl-4">
+                            The constitutional basis of the emerging state of Bangladesh. This document formalized the declaration made by Bangabandhu Sheikh Mujibur Rahman.
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#details" class="btn bg-white text-emerald-900 border-none hover:bg-stone-200 px-8">Read Document</a>
+                            <a href="#" class="btn btn-outline text-white hover:bg-white hover:text-emerald-900"><i class="fas fa-download"></i> PDF</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute flex gap-2 bottom-8 right-8">
+                    <a href="#slide3" class="btn btn-circle btn-sm bg-black/50 border-none text-white hover:bg-red-600">❮</a> 
+                    <a href="#slide2" class="btn btn-circle btn-sm bg-black/50 border-none text-white hover:bg-red-600">❯</a>
+                </div>
+            </div> 
+
+            <div id="slide2" class="carousel-item relative w-full">
+                <img src="https://images.unsplash.com/photo-1575317781078-433e24b74400?q=80&w=1600&auto=format&fit=crop" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-emerald-900/70 to-transparent flex items-center">
+                    <div class="px-8 md:px-20 max-w-2xl text-white">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider">Rare Archive</span>
+                            <span class="text-emerald-200 text-sm border-l border-emerald-500 pl-3">December 16, 1971</span>
+                        </div>
+                        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">Instrument of Surrender</h1>
+                        <p class="text-lg text-emerald-100 mb-8 border-l-4 border-emerald-500 pl-4">
+                            The historic document signed at Ramna Race Course marking the victory of Bangladesh and the surrender of Pakistani forces.
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#details" class="btn bg-white text-emerald-900 border-none hover:bg-stone-200 px-8">View Original</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute flex gap-2 bottom-8 right-8">
+                    <a href="#slide1" class="btn btn-circle btn-sm bg-black/50 border-none text-white hover:bg-red-600">❮</a> 
+                    <a href="#slide3" class="btn btn-circle btn-sm bg-black/50 border-none text-white hover:bg-red-600">❯</a>
+                </div>
+            </div> 
+
+            <div id="slide3" class="carousel-item relative w-full">
+                <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?q=80&w=1600&auto=format&fit=crop" class="w-full h-full object-cover grayscale" />
+                <div class="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-emerald-900/70 to-transparent flex items-center">
+                    <div class="px-8 md:px-20 max-w-2xl text-white">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-sm uppercase tracking-wider">Global Media</span>
+                            <span class="text-emerald-200 text-sm border-l border-emerald-500 pl-3">1971 Archives</span>
+                        </div>
+                        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">The World is Watching</h1>
+                        <p class="text-lg text-emerald-100 mb-8 border-l-4 border-orange-500 pl-4">
+                            Newspaper clippings from The Times, The New York Times, and other global outlets covering the genocide and resistance.
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#details" class="btn bg-white text-emerald-900 border-none hover:bg-stone-200 px-8">Browse Press</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute flex gap-2 bottom-8 right-8">
+                    <a href="#slide2" class="btn btn-circle btn-sm bg-black/50 border-none text-white hover:bg-red-600">❮</a> 
+                    <a href="#slide1" class="btn btn-circle btn-sm bg-black/50 border-none text-white hover:bg-red-600">❯</a>
+                </div>
+            </div> 
+
+        </div>
+    </section>
+
+    <section class="py-16 px-5 max-w-7xl mx-auto" id="details">
+        <div class="flex items-end justify-between mb-8 border-b-2 border-stone-200 pb-4">
+            <div>
+                <h2 class="text-3xl font-bold text-emerald-900">Official Decrees & Treaties</h2>
+                <p class="text-stone-500 mt-1">Legal documents from the Mujibnagar Government.</p>
+            </div>
+            <button class="btn btn-sm btn-ghost text-red-700">View All <i class="fas fa-arrow-right"></i></button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="card card-side bg-white shadow-md border border-stone-200 hover:shadow-xl transition duration-300">
+                <figure class="w-1/3 bg-stone-100 flex items-center justify-center p-4">
+                    <i class="fas fa-file-signature text-5xl text-emerald-800 opacity-50"></i>
+                </figure>
+                <div class="card-body w-2/3">
+                    <h3 class="card-title text-emerald-900 font-serif">The Six Point Movement</h3>
+                    <div class="badge badge-ghost text-xs">1966</div>
+                    <p class="text-stone-600 text-sm mt-2 line-clamp-2">The charter of demands drafted by Sheikh Mujibur Rahman that paved the way for independence.</p>
+                    <div class="card-actions justify-end mt-2">
+                        <button class="btn btn-xs bg-emerald-900 text-white">Read PDF</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-side bg-white shadow-md border border-stone-200 hover:shadow-xl transition duration-300">
+                <figure class="w-1/3 bg-stone-100 flex items-center justify-center p-4">
+                    <i class="fas fa-stamp text-5xl text-red-800 opacity-50"></i>
+                </figure>
+                <div class="card-body w-2/3">
+                    <h3 class="card-title text-emerald-900 font-serif">General Osmani's Orders</h3>
+                    <div class="badge badge-ghost text-xs">Sector Command</div>
+                    <p class="text-stone-600 text-sm mt-2 line-clamp-2">Directives issued to the Sector Commanders regarding guerilla warfare tactics.</p>
+                    <div class="card-actions justify-end mt-2">
+                        <button class="btn btn-xs bg-emerald-900 text-white">Read PDF</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-5 bg-stone-100">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-emerald-900 mb-10"><i class="fas fa-feather-alt text-red-600 mr-2"></i> Letters from the Front</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-red-600 relative overflow-hidden group">
+                    <div class="absolute top-2 right-2 text-stone-200 text-6xl font-serif opacity-20 group-hover:scale-110 transition">"</div>
+                    <h4 class="font-bold text-lg text-stone-800">To Mother, from Sector 2</h4>
+                    <p class="text-xs text-stone-500 font-mono mb-4">Oct 12, 1971 • Handwritten</p>
+                    <p class="text-stone-600 text-sm italic">"Do not worry about me, mother. If I do not return, know that I fought for a land where your grandchildren can live freely..."</p>
+                    <button class="btn btn-link btn-xs text-red-700 px-0 mt-4">Read Full Letter</button>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-emerald-600 relative overflow-hidden group">
+                    <div class="absolute top-2 right-2 text-stone-200 text-6xl font-serif opacity-20 group-hover:scale-110 transition">"</div>
+                    <h4 class="font-bold text-lg text-stone-800">The Student's Diary</h4>
+                    <p class="text-xs text-stone-500 font-mono mb-4">Nov 05, 1971 • Journal Entry</p>
+                    <p class="text-stone-600 text-sm italic">"The university is empty. We are moving towards the border tonight. The air smells of gunpowder and rain..."</p>
+                    <button class="btn btn-link btn-xs text-emerald-700 px-0 mt-4">Read Full Entry</button>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-600 relative overflow-hidden group">
+                    <div class="absolute top-2 right-2 text-stone-200 text-6xl font-serif opacity-20 group-hover:scale-110 transition">"</div>
+                    <h4 class="font-bold text-lg text-stone-800">Diplomatic Note</h4>
+                    <p class="text-xs text-stone-500 font-mono mb-4">Dec 03, 1971 • Official</p>
+                    <p class="text-stone-600 text-sm italic">"Urgent: Recognition of Bangladesh is imminent. The international community is shifting its stance..."</p>
+                    <button class="btn btn-link btn-xs text-blue-700 px-0 mt-4">View Document</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-5 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold text-emerald-900 mb-8">Press & Cartography</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            
+            <div class="relative group cursor-pointer overflow-hidden rounded-lg h-64">
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 sepia" alt="Newspaper">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-4">
+                    <span class="text-red-400 text-xs font-bold uppercase">Newspaper</span>
+                    <h3 class="text-white font-bold text-lg leading-tight">The Daily Ittefaq</h3>
+                    <p class="text-stone-300 text-xs mt-1">March 1971 Headlines</p>
+                </div>
+            </div>
+
+            <div class="relative group cursor-pointer overflow-hidden rounded-lg h-64">
+                <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 grayscale" alt="Map">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-4">
+                    <span class="text-blue-400 text-xs font-bold uppercase">Map</span>
+                    <h3 class="text-white font-bold text-lg leading-tight">Sector 11 Map</h3>
+                    <p class="text-stone-300 text-xs mt-1">Tactical Layout</p>
+                </div>
+            </div>
+
+            <div class="relative group cursor-pointer overflow-hidden rounded-lg h-64">
+                <img src="https://images.unsplash.com/photo-1586075010923-2dd45eeed8bd?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 sepia" alt="Press">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-4">
+                    <span class="text-red-400 text-xs font-bold uppercase">Foreign Press</span>
+                    <h3 class="text-white font-bold text-lg leading-tight">Time Magazine</h3>
+                    <p class="text-stone-300 text-xs mt-1">Cover Story: Genocide</p>
+                </div>
+            </div>
+
+            <a href="#" class="bg-emerald-900 rounded-lg h-64 flex flex-col items-center justify-center text-white hover:bg-emerald-800 transition">
+                <i class="fas fa-archive text-4xl mb-2"></i>
+                <span class="font-bold text-lg">View Archive</span>
+                <span class="text-xs text-emerald-300 mt-1">150+ Items</span>
+            </a>
+
+        </div>
+    </section>
+
+    <footer class="footer footer-center p-10 bg-emerald-950 text-emerald-100 mt-auto">
+        <aside>
+            <p>Copyright © 2026 - Liberation War Archive</p>
+            <div id="clockDisplay" class="font-mono text-emerald-400 mt-4 bg-emerald-900/50 px-4 py-1 rounded-full text-sm border border-emerald-800"></div>
+        </aside>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interviews - Liberation War Archive</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap'); 
+        h1, h2, .historic-font { font-family: 'Cinzel', serif; }
+        h3, h4, blockquote { font-family: 'Merriweather', serif; } 
+        body { font-family: 'Inter', sans-serif; }
+        
+        .audio-wave {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23064e3b' fill-opacity='0.1' d='M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: bottom;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 flex flex-col min-h-screen">
+
+    <nav class="navbar bg-emerald-950/95 backdrop-blur-md text-white shadow-lg sticky top-0 z-50 px-6 border-b-4 border-red-700">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden text-white"><i class="fas fa-bars"></i></div>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow-xl bg-stone-100 rounded-box w-52 text-emerald-900 border border-emerald-900">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="documents.html">Documents</a></li>
+                    <li><a href="interviews.html" class="font-bold bg-emerald-100">Interviews</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <a href="index.html" class="flex items-center gap-3 text-xl font-bold tracking-widest hover:scale-105 transition duration-300">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Flag_of_Bangladesh.svg" class="w-8 h-5 shadow-sm" alt="BD Flag">
+                <span class="historic-font text-white">Mukti<span class="text-red-500">Juddho</span></span>
+            </a>
+        </div>
+        <div class="navbar-end hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 gap-6 font-medium tracking-wide text-sm">
+                <li><a href="index.html" class="hover:text-red-400 transition hover:-translate-y-1">HOME</a></li>
+                <li><a href="documents.html" class="hover:text-red-400 transition hover:-translate-y-1">DOCUMENTS</a></li>
+                <li><a href="interviews.html" class="border-b-2 border-red-500 text-white">INTERVIEWS</a></li>
+                <li><a href="gallery.html" class="hover:text-red-400 transition hover:-translate-y-1">GALLERY</a></li>
+                <li><a href="contact.html" class="btn btn-sm bg-red-700 hover:bg-red-800 text-white border-none rounded-sm px-6 font-bold shadow-lg">CONTRIBUTE</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero h-[40vh] relative" style="background-image: url('https://images.unsplash.com/photo-1478737270239-2f02b77ac618?q=80&w=1200&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-emerald-900/80 mix-blend-multiply"></div>
+        <div class="hero-content text-center text-white relative z-10">
+            <div class="max-w-2xl">
+                <h1 class="text-5xl font-bold mb-4 tracking-wider">Voices of <span class="text-red-500">Freedom</span></h1>
+                <p class="text-xl font-light opacity-90 font-serif italic">"History is not just dates and maps; it is the memory of the people."</p>
+                
+                <div class="join mt-8 shadow-lg">
+                    <input class="input input-bordered join-item text-stone-900 w-64" placeholder="Search by name or sector..." />
+                    <select class="select select-bordered join-item text-stone-900">
+                        <option disabled selected>Role</option>
+                        <option>Freedom Fighter</option>
+                        <option>Birangona</option>
+                        <option>Intellectual</option>
+                        <option>Refugee</option>
+                    </select>
+                    <button class="btn join-item bg-red-700 hover:bg-red-800 text-white border-none">Search</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-2 mb-8">
+                <div class="h-1 w-12 bg-red-600"></div>
+                <h2 class="text-2xl font-bold text-emerald-900 tracking-widest uppercase">Spotlight Testimony</h2>
+            </div>
+
+            <div class="card lg:card-side bg-stone-50 shadow-xl border border-stone-200 overflow-hidden">
+                <figure class="lg:w-3/5 relative bg-black group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1535905557558-afc4877a26fc?q=80&w=1000&auto=format&fit=crop" alt="Interview Thumbnail" class="w-full h-full object-cover opacity-70 group-hover:opacity-50 transition duration-500"/>
+                    
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <button class="btn btn-circle btn-lg bg-red-600/90 hover:bg-red-700 text-white border-none scale-100 group-hover:scale-110 transition duration-300 shadow-2xl">
+                            <i class="fas fa-play text-2xl pl-1"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="absolute bottom-4 left-4 bg-black/60 px-3 py-1 rounded text-white text-sm font-mono">
+                        <i class="fas fa-clock mr-1"></i> 45:12
+                    </div>
+                </figure>
+
+                <div class="card-body lg:w-2/5 p-10">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h2 class="card-title text-3xl font-serif text-emerald-950 mb-1">Taramon Bibi</h2>
+                            <div class="badge badge-error text-white font-bold tracking-wide">Bir Protik</div>
+                        </div>
+                        <i class="fas fa-quote-right text-4xl text-stone-200"></i>
+                    </div>
+                    
+                    <div class="divider my-2"></div>
+                    
+                    <div class="space-y-4 text-stone-600 leading-relaxed">
+                        <p><strong>Role:</strong> Freedom Fighter (Sector 11)</p>
+                        <p><strong>Biography:</strong> Born in Kurigram, Taramon Bibi joined the Mukti Bahini at a young age. She initially cooked for the camp but soon learned to handle weapons and engaged in direct combat against Pakistani forces.</p>
+                        
+                        <div class="bg-emerald-50 p-4 rounded-lg border-l-4 border-emerald-600 italic text-sm text-emerald-900">
+                            "I didn't fight for a medal. I fought because I couldn't stand seeing my country burn. We had no fear of death, only the fear of losing."
+                        </div>
+                    </div>
+
+                    <div class="card-actions justify-end mt-6">
+                        <button class="btn btn-outline border-emerald-800 text-emerald-800 hover:bg-emerald-800 hover:text-white" onclick="transcript_modal_1.showModal()">
+                            <i class="fas fa-file-alt"></i> Read Transcript
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-stone-100">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-emerald-900 mb-12">Video Testimonies</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="card bg-white shadow-md hover:shadow-2xl transition duration-300 border border-stone-200 group">
+                    <figure class="relative h-48 overflow-hidden bg-black">
+                        <img src="https://images.unsplash.com/photo-1555890832-159c9968413b?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-700 opacity-80" alt="Veteran" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-play-circle text-5xl text-white opacity-80 group-hover:opacity-100 group-hover:scale-110 transition drop-shadow-lg"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body p-6">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-emerald-950">Commander Rafiqul Islam</h3>
+                            <span class="badge badge-ghost text-xs">Sector 1</span>
+                        </div>
+                        <p class="text-sm text-stone-600 mt-2 line-clamp-3">Detailed account of the Chittagong uprising and the capture of the radio station on March 26th.</p>
+                        <div class="mt-4 flex gap-2">
+                            <button class="btn btn-sm btn-circle bg-stone-100 border-none hover:bg-red-100 text-red-600"><i class="fas fa-heart"></i></button>
+                            <button class="btn btn-sm btn-block bg-emerald-900 text-white hover:bg-emerald-800 border-none">Watch Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card bg-white shadow-md hover:shadow-2xl transition duration-300 border border-stone-200 group">
+                    <figure class="relative h-48 overflow-hidden bg-black">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-700 opacity-80" alt="Survivor" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-play-circle text-5xl text-white opacity-80 group-hover:opacity-100 group-hover:scale-110 transition drop-shadow-lg"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body p-6">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-emerald-950">Mrs. Rokeya Begum</h3>
+                            <span class="badge badge-ghost text-xs">Survivor</span>
+                        </div>
+                        <p class="text-sm text-stone-600 mt-2 line-clamp-3">A harrowing testimony of survival during the Operation Searchlight in Dhaka University area.</p>
+                        <div class="mt-4 flex gap-2">
+                            <button class="btn btn-sm btn-circle bg-stone-100 border-none hover:bg-red-100 text-red-600"><i class="fas fa-heart"></i></button>
+                            <button class="btn btn-sm btn-block bg-emerald-900 text-white hover:bg-emerald-800 border-none">Watch Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card bg-white shadow-md hover:shadow-2xl transition duration-300 border border-stone-200 group">
+                    <figure class="relative h-48 overflow-hidden bg-black">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-700 opacity-80" alt="Intellectual" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="fas fa-play-circle text-5xl text-white opacity-80 group-hover:opacity-100 group-hover:scale-110 transition drop-shadow-lg"></i>
+                        </div>
+                    </figure>
+                    <div class="card-body p-6">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-emerald-950">Dr. A.H. Khan</h3>
+                            <span class="badge badge-ghost text-xs">Intellectual</span>
+                        </div>
+                        <p class="text-sm text-stone-600 mt-2 line-clamp-3">Discussing the role of Shadhin Bangla Betar Kendra in boosting the morale of the nation.</p>
+                        <div class="mt-4 flex gap-2">
+                            <button class="btn btn-sm btn-circle bg-stone-100 border-none hover:bg-red-100 text-red-600"><i class="fas fa-heart"></i></button>
+                            <button class="btn btn-sm btn-block bg-emerald-900 text-white hover:bg-emerald-800 border-none">Watch Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 audio-wave bg-emerald-50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-emerald-900 mb-8 flex items-center gap-3">
+                <i class="fas fa-podcast text-red-600"></i> Audio Chronicles
+            </h2>
+
+            <div class="bg-white rounded-xl shadow-lg border border-emerald-100 overflow-hidden">
+                <div class="grid grid-cols-12 bg-emerald-900 text-white p-4 font-bold text-sm uppercase tracking-wider">
+                    <div class="col-span-1 text-center">#</div>
+                    <div class="col-span-5">Title / Speaker</div>
+                    <div class="col-span-2">Date</div>
+                    <div class="col-span-4 text-center">Player</div>
+                </div>
+
+                <div class="grid grid-cols-12 p-4 border-b border-stone-100 hover:bg-emerald-50/50 items-center transition">
+                    <div class="col-span-1 text-center font-mono text-stone-400">01</div>
+                    <div class="col-span-5">
+                        <h4 class="font-bold text-stone-800">Shadhin Bangla Betar Kendra Broadcast</h4>
+                        <p class="text-xs text-stone-500">M.R. Akhtar Mukul (Charampatra)</p>
+                    </div>
+                    <div class="col-span-2 text-sm text-stone-500 font-mono">May 25, 1971</div>
+                    <div class="col-span-4">
+                        <audio controls class="w-full h-8">
+                            <source src="#" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-12 p-4 border-b border-stone-100 hover:bg-emerald-50/50 items-center transition">
+                    <div class="col-span-1 text-center font-mono text-stone-400">02</div>
+                    <div class="col-span-5">
+                        <h4 class="font-bold text-stone-800">The Surrender Announcement</h4>
+                        <p class="text-xs text-stone-500">All India Radio Recording</p>
+                    </div>
+                    <div class="col-span-2 text-sm text-stone-500 font-mono">Dec 16, 1971</div>
+                    <div class="col-span-4">
+                        <audio controls class="w-full h-8">
+                            <source src="#" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-12 p-4 hover:bg-emerald-50/50 items-center transition">
+                    <div class="col-span-1 text-center font-mono text-stone-400">03</div>
+                    <div class="col-span-5">
+                        <h4 class="font-bold text-stone-800">Field Interview: Guerilla Unit</h4>
+                        <p class="text-xs text-stone-500">Anonymous Fighter, Sector 2</p>
+                    </div>
+                    <div class="col-span-2 text-sm text-stone-500 font-mono">Aug 10, 1971</div>
+                    <div class="col-span-4">
+                        <audio controls class="w-full h-8">
+                            <source src="#" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer footer-center p-10 bg-emerald-950 text-emerald-100 mt-auto border-t-4 border-red-800">
+        <aside>
+            <div class="flex items-center gap-3 mb-4">
+                <span class="w-12 h-12 bg-red-600 rounded-full shadow-inner shadow-black/30"></span>
+                <span class="font-bold text-3xl font-serif tracking-wider">1971</span>
+            </div>
+            <p class="font-bold text-lg">Liberation War Archive</p> 
+            <p class="opacity-70">Dedicated to the heroes of Bangladesh.</p>
+            <div id="clockDisplay" class="font-mono text-emerald-400 mt-6 bg-black/30 px-6 py-2 rounded-full text-sm border border-emerald-800 shadow-inner">Loading Time...</div>
+        </aside>
+    </footer>
+
+    <dialog id="transcript_modal_1" class="modal">
+        <div class="modal-box bg-white text-stone-800 w-11/12 max-w-3xl">
+            <h3 class="font-bold text-lg border-b pb-2 mb-4">Transcript: Taramon Bibi Testimony</h3>
+            <p class="py-4 text-justify leading-loose font-serif">
+                [Interviewer]: When did you decide to join the war?<br><br>
+                [Taramon Bibi]: It was when the Pakistani army set fire to our village. I saw the smoke rising from the fields. My father told me to hide, but I couldn't. I went to the Mukti Bahini camp nearby...<br><br>
+                [Interviewer]: Were you afraid?<br><br>
+                [Taramon Bibi]: Fear is for those who have something to lose. We had already lost our peace. I carried ammunition, cooked rice, and later, I held a rifle. The commander taught me how to aim...
+            </p>
+            <div class="modal-action">
+                <form method="dialog">
+                    <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+                    <button class="btn bg-red-700 text-white hover:bg-red-800">Close</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liberation War Archive - Preserving the history and memories of the 1971 Liberation War of Bangladesh.">
+    <title>Home - Liberation War Archive</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;600&display=swap'); 
+        
+        h1, h2, .historic-font { font-family: 'Cinzel', serif; }
+        h3, h4, blockquote { font-family: 'Merriweather', serif; } 
+        body { font-family: 'Inter', sans-serif; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f5f5f4; }
+        ::-webkit-scrollbar-thumb { background: #064e3b; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #991b1b; }
+
+        /* Parallax Class */
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.7); }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 flex flex-col min-h-screen">
+
+    <nav class="navbar bg-emerald-950/95 backdrop-blur-md text-white shadow-2xl sticky top-0 z-50 px-6 border-b-4 border-red-700">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden text-white"><i class="fas fa-bars"></i></div>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow-xl bg-stone-100 rounded-box w-52 text-emerald-900 border border-emerald-900">
+                    <li><a href="index.html" class="font-bold bg-emerald-100">Home</a></li>
+                    <li><a href="documents.html">Documents</a></li>
+                    <li><a href="interviews.html">Interviews</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <a href="index.html" class="flex items-center gap-3 text-2xl font-bold tracking-widest hover:scale-105 transition duration-300">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Flag_of_Bangladesh.svg" class="w-10 h-6 shadow-sm" alt="BD Flag">
+                <span class="historic-font text-white">Mukti<span class="text-red-500">Juddho</span></span>
+            </a>
+        </div>
+        <div class="navbar-end hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 gap-6 font-medium tracking-wide text-sm">
+                <li><a href="index.html" class="border-b-2 border-red-500 text-white">HOME</a></li>
+                <li><a href="documents.html" class="hover:text-red-400 transition hover:-translate-y-1">DOCUMENTS</a></li>
+                <li><a href="interviews.html" class="hover:text-red-400 transition hover:-translate-y-1">INTERVIEWS</a></li>
+                <li><a href="gallery.html" class="hover:text-red-400 transition hover:-translate-y-1">GALLERY</a></li>
+                <li><a href="contact.html" class="btn btn-sm bg-red-700 hover:bg-red-800 text-white border-none rounded-sm px-6 font-bold shadow-lg shadow-red-900/50">CONTRIBUTE</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero min-h-screen parallax relative" style="background-image: url('https://images.unsplash.com/photo-1589401083434-2e9217622617?q=80&w=1200&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-emerald-950"></div>
+        <div class="hero-content text-center text-white relative z-10">
+            <div class="max-w-4xl">
+                <div class="mb-4 flex justify-center">
+                    <span class="bg-red-600 text-white text-xs font-bold px-4 py-1 uppercase tracking-[0.3em] rounded-sm shadow-lg">The Great Liberation War 1971</span>
+                </div>
+                <h1 class="mb-6 text-6xl md:text-8xl font-bold leading-tight text-shadow">
+                    Preserving <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-orange-500">Valor & Sacrifice</span>
+                </h1>
+                <p class="mb-10 text-xl md:text-2xl font-light text-stone-200 max-w-2xl mx-auto leading-relaxed italic">
+                    "Ebarer songram amader muktir songram, ebarer songram swadhinotar songram."
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <a href="#intro" class="btn btn-lg bg-emerald-800 hover:bg-emerald-900 text-white border-emerald-700 rounded-sm px-8 shadow-xl">Begin Journey</a>
+                    <a href="gallery.html" class="btn btn-lg btn-outline border-white text-white hover:bg-white hover:text-emerald-900 rounded-sm px-8 backdrop-blur-sm">View Gallery</a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/50">
+            <i class="fas fa-chevron-down text-3xl"></i>
+        </div>
+    </div>
+
+    <section id="intro" class="py-24 px-6 bg-stone-100 relative overflow-hidden">
+        <div class="absolute top-0 right-0 opacity-5 pointer-events-none">
+            <i class="fas fa-monument text-[400px] text-emerald-900"></i>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8">
+                <div class="border-l-8 border-red-600 pl-6">
+                    <h4 class="text-emerald-800 font-bold uppercase tracking-widest text-sm mb-2">About The Archive</h4>
+                    <h2 class="text-4xl md:text-5xl font-bold text-stone-900 leading-tight">Preserving the Birth of a Nation</h2>
+                </div>
+                <p class="text-lg text-stone-700 leading-relaxed text-justify">
+                    The <strong>Liberation War Archive</strong> is a comprehensive digital repository dedicated to documenting the nine-month-long struggle that birthed Bangladesh in 1971. It serves as a bridge between the heroic past and the future generations.
+                </p>
+                <p class="text-lg text-stone-700 leading-relaxed text-justify">
+                    <strong>Significance:</strong> This archive is not just a collection of files; it is a testament to the genocide, the resilience of the Mukti Bahini, and the unwavering spirit of the Bengali people. By digitizing treaties, personal diaries, and rare footage, we ensure that the true history of our independence remains undistorted and accessible to the world forever.
+                </p>
+                <div class="flex gap-4 pt-4">
+                    <div class="flex flex-col items-center p-4 bg-white shadow-md rounded-lg border-t-4 border-emerald-600 min-w-[120px]">
+                        <span class="text-3xl font-bold text-emerald-800">9</span>
+                        <span class="text-xs uppercase text-stone-500 font-bold">Months War</span>
+                    </div>
+                    <div class="flex flex-col items-center p-4 bg-white shadow-md rounded-lg border-t-4 border-red-600 min-w-[120px]">
+                        <span class="text-3xl font-bold text-red-700">3M</span>
+                        <span class="text-xs uppercase text-stone-500 font-bold">Martyrs</span>
+                    </div>
+                    <div class="flex flex-col items-center p-4 bg-white shadow-md rounded-lg border-t-4 border-emerald-600 min-w-[120px]">
+                        <span class="text-3xl font-bold text-emerald-800">16</span>
+                        <span class="text-xs uppercase text-stone-500 font-bold">Dec Victory</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative group">
+                <div class="absolute -inset-4 bg-gradient-to-r from-red-600 to-emerald-600 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                <img src="https://images.unsplash.com/photo-1596899223071-723a36b3f886?q=80&w=800&auto=format&fit=crop" class="relative rounded-lg shadow-2xl w-full object-cover transform transition duration-500 group-hover:scale-[1.01] grayscale group-hover:grayscale-0" alt="Jatiyo Smriti Soudho">
+                <div class="absolute bottom-0 left-0 right-0 bg-black/70 p-4 rounded-b-lg backdrop-blur-sm">
+                    <p class="text-white text-center italic font-serif">"Remembering the millions who gave their lives."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-emerald-950 text-stone-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <span class="text-red-500 font-bold tracking-widest uppercase">Explore The Collections</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-2 text-white">Featured Archives</h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-24">
+                <div class="order-2 md:order-1 relative group cursor-pointer">
+                    <div class="absolute inset-0 bg-stone-200 rotate-3 rounded-sm shadow-lg group-hover:rotate-6 transition duration-500"></div>
+                    <img src="https://images.unsplash.com/photo-1586282023357-194ac27494a4?q=80&w=800&auto=format&fit=crop" class="relative w-full h-80 object-cover rounded-sm shadow-2xl sepia" alt="Document">
+                </div>
+                <div class="order-1 md:order-2 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-red-400 font-bold tracking-widest uppercase text-sm">
+                        <i class="fas fa-file-contract"></i> Important Documents
+                    </div>
+                    <h3 class="text-3xl font-bold text-white">The Proclamation of Independence</h3>
+                    <p class="text-emerald-100/80 leading-relaxed text-lg">
+                        Explore the foundational legal documents of Bangladesh. From the initial declaration on March 26th to the formal Proclamation by the Mujibnagar Government on April 10th, 1971.
+                    </p>
+                    <a href="documents.html" class="btn btn-outline border-red-500 text-red-400 hover:bg-red-600 hover:text-white rounded-none uppercase tracking-widest">
+                        Read Document <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-24">
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 text-red-400 font-bold tracking-widest uppercase text-sm">
+                        <i class="fas fa-microphone-lines"></i> Oral History
+                    </div>
+                    <h3 class="text-3xl font-bold text-white">Voices from the Frontlines</h3>
+                    <p class="text-emerald-100/80 leading-relaxed text-lg">
+                        Listen to the untold stories of Sector Commanders, Birangonas, and the common people who risked everything. Our audio archive preserves the raw emotion and facts of the war.
+                    </p>
+                    <a href="interviews.html" class="btn btn-outline border-red-500 text-red-400 hover:bg-red-600 hover:text-white rounded-none uppercase tracking-widest">
+                        Listen Now <i class="fas fa-headphones ml-2"></i>
+                    </a>
+                </div>
+                <div class="relative group cursor-pointer">
+                    <div class="absolute inset-0 bg-stone-800 -rotate-3 rounded-lg shadow-lg group-hover:-rotate-6 transition duration-500"></div>
+                    <div class="relative w-full h-80 bg-stone-900 rounded-lg flex items-center justify-center border border-stone-700 group-hover:border-red-600 transition">
+                        <i class="fas fa-wave-square text-6xl text-red-600 animate-pulse"></i>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <div class="h-1 bg-stone-700 rounded-full overflow-hidden">
+                                <div class="h-full bg-red-600 w-1/3"></div>
+                            </div>
+                            <div class="flex justify-between text-xs text-stone-400 mt-2">
+                                <span>04:20</span>
+                                <span>Interview #71</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 relative group cursor-pointer">
+                    <div class="grid grid-cols-2 gap-2">
+                        <img src="https://images.unsplash.com/photo-1533552802874-97210086c2d1?q=80&w=300&auto=format&fit=crop" class="rounded shadow-lg transform translate-y-4 hover:translate-y-0 transition duration-500 grayscale hover:grayscale-0">
+                        <img src="https://images.unsplash.com/photo-1579975096649-e773152704a9?q=80&w=300&auto=format&fit=crop" class="rounded shadow-lg transform -translate-y-4 hover:translate-y-0 transition duration-500 grayscale hover:grayscale-0">
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-red-400 font-bold tracking-widest uppercase text-sm">
+                        <i class="fas fa-camera-retro"></i> Photographic Evidence
+                    </div>
+                    <h3 class="text-3xl font-bold text-white">Witnessing History</h3>
+                    <p class="text-emerald-100/80 leading-relaxed text-lg">
+                        A curated gallery of high-resolution images capturing the genocide, the refugee crisis, the guerilla warfare, and the ultimate victory on December 16th.
+                    </p>
+                    <a href="gallery.html" class="btn btn-outline border-red-500 text-red-400 hover:bg-red-600 hover:text-white rounded-none uppercase tracking-widest">
+                        View Gallery <i class="fas fa-images ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-stone-100">
+        <h2 class="text-3xl font-bold text-center text-stone-900 mb-12 font-serif">Key Dates of 1971</h2>
+        <div class="flex flex-col md:flex-row justify-center items-center gap-8 max-w-6xl mx-auto">
+            <div class="card w-full md:w-1/4 bg-white shadow-lg border-t-8 border-red-600 hover:-translate-y-2 transition duration-300">
+                <div class="card-body items-center text-center">
+                    <span class="text-4xl font-bold text-stone-300">01</span>
+                    <h3 class="text-xl font-bold text-emerald-900">March 26</h3>
+                    <p class="text-sm text-stone-600">Declaration of Independence & Operation Searchlight began.</p>
+                </div>
+            </div>
+            <div class="hidden md:block text-stone-300 text-4xl"><i class="fas fa-chevron-right"></i></div>
+            <div class="card w-full md:w-1/4 bg-white shadow-lg border-t-8 border-emerald-600 hover:-translate-y-2 transition duration-300">
+                <div class="card-body items-center text-center">
+                    <span class="text-4xl font-bold text-stone-300">02</span>
+                    <h3 class="text-xl font-bold text-emerald-900">April 17</h3>
+                    <p class="text-sm text-stone-600">Mujibnagar Government formed in Meherpur.</p>
+                </div>
+            </div>
+            <div class="hidden md:block text-stone-300 text-4xl"><i class="fas fa-chevron-right"></i></div>
+            <div class="card w-full md:w-1/4 bg-white shadow-lg border-t-8 border-red-600 hover:-translate-y-2 transition duration-300">
+                <div class="card-body items-center text-center">
+                    <span class="text-4xl font-bold text-stone-300">03</span>
+                    <h3 class="text-xl font-bold text-emerald-900">Dec 16</h3>
+                    <p class="text-sm text-stone-600">Victory Day. Pakistani forces surrendered in Dhaka.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 parallax relative" style="background-image: url('https://images.unsplash.com/photo-1532274402911-5a369e4c4bb5?q=80&w=1200&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-emerald-900/90"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center">
+            <i class="fas fa-quote-left text-6xl text-red-500/50 mb-6"></i>
+            <blockquote class="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
+                "My greatest strength is the love for my people, my greatest weakness is that I love them too much."
+            </blockquote>
+            <cite class="text-xl text-red-400 font-bold not-italic tracking-wider uppercase">— Bangabandhu Sheikh Mujibur Rahman</cite>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-white border-t border-stone-200">
+        <div class="max-w-4xl mx-auto text-center bg-stone-100 rounded-2xl p-10 border border-stone-200 shadow-inner">
+            <h2 class="text-3xl font-bold text-emerald-900 mb-4">Contribute to History</h2>
+            <p class="text-stone-600 mb-8">Do you have a family story, a photograph, or a letter from 1971? Help us expand the archive.</p>
+            <a href="contact.html" class="btn btn-wide bg-red-700 hover:bg-red-800 text-white border-none shadow-lg">Submit Materials</a>
+        </div>
+    </section>
+
+    <footer class="footer footer-center p-10 bg-emerald-950 text-emerald-100 mt-auto border-t-4 border-red-800">
+        <aside>
+            <div class="flex items-center gap-3 mb-4">
+                <span class="w-12 h-12 bg-red-600 rounded-full shadow-inner shadow-black/30"></span>
+                <span class="font-bold text-3xl font-serif tracking-wider">1971</span>
+            </div>
+            <p class="font-bold text-lg">Liberation War Archive</p> 
+            <p class="opacity-70">Dedicated to the heroes of Bangladesh.</p>
+            
+            <div class="flex gap-4 mt-4">
+                <a class="link link-hover hover:text-red-400"><i class="fab fa-facebook text-xl"></i></a>
+                <a class="link link-hover hover:text-red-400"><i class="fab fa-youtube text-xl"></i></a>
+                <a class="link link-hover hover:text-red-400"><i class="fab fa-twitter text-xl"></i></a>
+            </div>
+
+            <div id="clockDisplay" class="font-mono text-emerald-400 mt-6 bg-black/30 px-6 py-2 rounded-full text-sm border border-emerald-800 shadow-inner">Loading Time...</div>
+        </aside>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

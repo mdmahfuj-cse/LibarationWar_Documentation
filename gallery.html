@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery & Media - Liberation War Archive</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.7.2/dist/full.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap'); h1, h2, h3, h4 { font-family: 'Merriweather', serif; } body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-stone-50 flex flex-col min-h-screen">
+
+    <nav class="navbar bg-emerald-900 text-white shadow-lg sticky top-0 z-50 px-5">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden"><i class="fas fa-bars"></i></div>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-stone-100 rounded-box w-52 text-emerald-900">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="documents.html">Documents</a></li>
+                    <li><a href="interviews.html">Interviews</a></li>
+                    <li><a href="gallery.html" class="font-bold bg-emerald-100">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <a href="index.html" class="flex items-center gap-2 text-xl font-bold tracking-widest"><span class="w-8 h-8 bg-red-600 rounded-full flex items-center justify-center text-xs">1971</span> Liberation Archive</a>
+        </div>
+        <div class="navbar-end hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 gap-4 font-medium">
+                <li><a href="index.html" class="hover:text-red-200 transition">Home</a></li>
+                <li><a href="documents.html" class="hover:text-red-200 transition">Documents</a></li>
+                <li><a href="interviews.html" class="hover:text-red-200 transition">Interviews</a></li>
+                <li><a href="gallery.html" class="border-b-2 border-red-500 text-red-100">Gallery</a></li>
+                <li><a href="contact.html" class="btn btn-sm bg-red-700 hover:bg-red-800 text-white border-none rounded px-6">Contribute</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="bg-emerald-800 text-white py-16 text-center">
+        <h1 class="text-4xl font-bold">Media Archive</h1>
+        <p class="mt-2 text-emerald-200 opacity-90">A curated collection of photos, footage, writings, and resources.</p>
+    </section>
+
+    <section class="container mx-auto px-5 py-12 flex-grow max-w-7xl">
+        
+        <div class="mb-16">
+            <h2 class="text-2xl font-bold text-emerald-900 mb-6 flex items-center gap-2">
+                <i class="fas fa-camera-retro text-red-600"></i> Photographic History
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="relative group overflow-hidden rounded-lg shadow-md cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1579975096649-e773152704a9?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Victory Day">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                        <span class="text-white font-medium">Victory Day Celebrations</span>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg shadow-md cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1533552802874-97210086c2d1?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Refugees">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                        <span class="text-white font-medium">Refugee Camps</span>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg shadow-md cursor-pointer h-64">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_uK_bX_2_y_w_z_1_x_4_v_5_6_7_8_9_0&s" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" alt="Freedom Fighters">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                        <span class="text-white font-medium">Training Camps</span>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-lg shadow-md cursor-pointer h-64 bg-stone-200 flex flex-col items-center justify-center hover:bg-stone-300 transition">
+                    <i class="fas fa-arrow-right text-3xl text-emerald-800 mb-2"></i>
+                    <span class="text-emerald-900 font-bold">View All Photos</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="mb-16">
+            <h2 class="text-2xl font-bold text-emerald-900 mb-6 flex items-center gap-2">
+                <i class="fas fa-film text-red-600"></i> Footage & Interviews
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card bg-white shadow-md border border-stone-200">
+                    <figure class="bg-black h-48 flex items-center justify-center relative group cursor-pointer">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition"></div>
+                        <i class="fas fa-play-circle text-5xl text-white opacity-80 group-hover:opacity-100 transition transform group-hover:scale-110"></i>
+                    </figure>
+                    <div class="card-body p-5">
+                        <h3 class="font-bold text-lg text-emerald-900">7th March Speech</h3>
+                        <p class="text-sm text-stone-600">Historic speech by Bangabandhu Sheikh Mujibur Rahman.</p>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-md border border-stone-200">
+                    <figure class="bg-black h-48 flex items-center justify-center relative group cursor-pointer">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition"></div>
+                        <i class="fas fa-play-circle text-5xl text-white opacity-80 group-hover:opacity-100 transition transform group-hover:scale-110"></i>
+                    </figure>
+                    <div class="card-body p-5">
+                        <h3 class="font-bold text-lg text-emerald-900">Sector 11 Operations</h3>
+                        <p class="text-sm text-stone-600">Rare footage of naval commando operations.</p>
+                    </div>
+                </div>
+                <div class="card bg-white shadow-md border border-stone-200">
+                    <figure class="bg-black h-48 flex items-center justify-center relative group cursor-pointer">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition"></div>
+                        <i class="fas fa-play-circle text-5xl text-white opacity-80 group-hover:opacity-100 transition transform group-hover:scale-110"></i>
+                    </figure>
+                    <div class="card-body p-5">
+                        <h3 class="font-bold text-lg text-emerald-900">Interview: Taramon Bibi</h3>
+                        <p class="text-sm text-stone-600">Testimony from a Bir Protik regarding her role.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="mb-16">
+            <h2 class="text-2xl font-bold text-emerald-900 mb-6 flex items-center gap-2">
+                <i class="fas fa-newspaper text-red-600"></i> Blogs & Articles
+            </h2>
+            <div class="flex flex-col gap-4">
+                <a href="#" class="block bg-white p-6 rounded-lg shadow-sm border border-stone-200 hover:border-red-500 hover:shadow-md transition group">
+                    <h3 class="text-xl font-bold text-emerald-900 group-hover:text-red-700">The Intellectuals of 1971</h3>
+                    <p class="text-stone-600 mt-1 text-sm">An in-depth look at the martyred intellectuals and their contribution to the nation's independence.</p>
+                    <span class="text-xs text-stone-400 mt-2 block">Published: Dec 14, 2023</span>
+                </a>
+                <a href="#" class="block bg-white p-6 rounded-lg shadow-sm border border-stone-200 hover:border-red-500 hover:shadow-md transition group">
+                    <h3 class="text-xl font-bold text-emerald-900 group-hover:text-red-700">Understanding the 6 Point Movement</h3>
+                    <p class="text-stone-600 mt-1 text-sm">How the 6-point demand laid the groundwork for the Liberation War.</p>
+                    <span class="text-xs text-stone-400 mt-2 block">Published: Nov 20, 2023</span>
+                </a>
+                <a href="#" class="block bg-white p-6 rounded-lg shadow-sm border border-stone-200 hover:border-red-500 hover:shadow-md transition group">
+                    <h3 class="text-xl font-bold text-emerald-900 group-hover:text-red-700">Women in the Liberation War</h3>
+                    <p class="text-stone-600 mt-1 text-sm">Stories of courage and sacrifice from the women who fought on the frontlines and behind scenes.</p>
+                    <span class="text-xs text-stone-400 mt-2 block">Published: Mar 08, 2024</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold text-emerald-900 mb-6 flex items-center gap-2">
+                <i class="fas fa-link text-red-600"></i> External Resources
+            </h2>
+            <div class="flex flex-wrap gap-4">
+                <a href="#" class="btn btn-outline border-emerald-800 text-emerald-800 hover:bg-emerald-800 hover:text-white"><i class="fas fa-external-link-alt"></i> Ministry of Liberation War Affairs</a>
+                <a href="#" class="btn btn-outline border-emerald-800 text-emerald-800 hover:bg-emerald-800 hover:text-white"><i class="fas fa-external-link-alt"></i> Liberation War Museum</a>
+                <a href="#" class="btn btn-outline border-emerald-800 text-emerald-800 hover:bg-emerald-800 hover:text-white"><i class="fas fa-external-link-alt"></i> 1971 Genocide Archive</a>
+                <a href="#" class="btn btn-outline border-emerald-800 text-emerald-800 hover:bg-emerald-800 hover:text-white"><i class="fas fa-external-link-alt"></i> Virtual Museum of Aggression</a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="footer footer-center p-10 bg-emerald-950 text-emerald-100 mt-auto">
+        <aside>
+            <p>Copyright © 2026 - Liberation War Archive</p>
+            <div id="clockDisplay" class="font-mono text-emerald-400 mt-4 bg-emerald-900/50 px-4 py-1 rounded-full text-sm border border-emerald-800"></div>
+        </aside>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
